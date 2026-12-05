@@ -1,3 +1,5 @@
+<p align="center"><img src="logo.png" alt="Amana logo" width="120"></p>
+
 # Amana: multi-service delivery platform 🛵
 
 > Food, groceries, parcels and bill payments, delivered in Kairouan, Tunisia.

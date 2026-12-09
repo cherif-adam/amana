@@ -33,7 +33,7 @@
 
 ## 📊 In numbers
 
-| 4 | 9 | 18 + 23 | 25 | 66 | 5 |
+| 4 | 9 | 18 + 23 | 25 | 110+ | 8 |
 |:-:|:-:|:-:|:-:|:-:|:-:|
 | apps | service types | driver + partner screens | admin pages | SQL migrations | Edge Functions |
 

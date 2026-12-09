@@ -27,7 +27,7 @@
 
 ![Client app: AI assistant, cart, live tracking, loyalty card](screens-client.jpg)
 
-![Driver and partner apps: active delivery, earnings, live orders, promotions, analytics](screens-driver-partner.jpg)
+![Driver and partner apps: active delivery, earnings, live orders, promotions](screens-driver-partner.jpg)
 
 ![Admin dashboard: live overview and live driver map](screens-admin.jpg)
 
